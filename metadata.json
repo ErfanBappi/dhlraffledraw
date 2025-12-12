@@ -1,0 +1,5 @@
+{
+  "name": "DHL Raffle Draw-Batch system",
+  "description": "A minimalist, high-performance raffle draw application with admin controls, elimination rules, and dual-display modes.",
+  "requestFramePermissions": []
+}
